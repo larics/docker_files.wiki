@@ -1,4 +1,4 @@
-## How to install the Docker engine?
+## How to install Docker engine?
 
 To install the Docker engine follow these [instructions](https://docs.docker.com/engine/install/ubuntu/) for installation on Ubuntu. 
 
