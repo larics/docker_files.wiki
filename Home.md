@@ -7,6 +7,6 @@ Core themes we cover are:
 * [How to install docker?](https://github.com/larics/docker_files/wiki/Installation) 
 * [How to use docker?](https://github.com/larics/docker_files/wiki/Usage) 
 * How to run GPU application inside docker? 
-* FAQs(https://github.com/larics/docker_files/wiki/FAQs)
+* [FAQs](https://github.com/larics/docker_files/wiki/FAQs)
 
 Check corresponding pages for the explanation.
