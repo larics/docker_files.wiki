@@ -2,6 +2,16 @@ Welcome to the docker_files wiki!
 
 Aim of the wiki is to simplify usage of the `docker_files` repository. 
 
+## Concepts
+
+In next figure it is shown how to create docker container from Dockerfile 
+
+![Figure 1.](./utils/assets/figure1.png) 
+
+In following figure it's possible to see how different commands for docker container are used: 
+
+![Figure 2.](./utils/assets/figure2.png)
+
 ## Content: 
 ### 1. [Why do we use docker in robotics?](https://github.com/larics/docker_files/wiki/1.-Introduction) 
 ### 2. [How to install docker?](https://github.com/larics/docker_files/wiki/2.-Installation) 
@@ -9,4 +19,7 @@ Aim of the wiki is to simplify usage of the `docker_files` repository.
 ### 4. [How to use docker with GPU?](https://github.com/larics/docker_files/wiki/4.-GPU-support) 
 ### 5. [FAQs](https://github.com/larics/docker_files/wiki/5.-FAQs)
 
-Check corresponding pages for the explanation.
+## Suggestions
+
+If you have any ideas how to make this repository better, please don't hesitate 
+to reach out to: `filip.zoric@fer.hr`. 
