@@ -14,7 +14,7 @@ On Windows, the Docker engine is not supported. Instead, please follow these ins
 3. _(Optional but recommended)_ Run a demo container as shown [here](https://docs.docker.com/guides/walkthroughs/run-a-container/)
 4. You can use Docker with the help of the desktop application or use a command line interface in WSL as you normally would in Linux. **Important**: `docker` command will not work in WSL if Docker Desktop is not running (at least in the background).
 
-## GPU support: 
+## GPU support 
 
 In order to be able to use GPU effectively (assuming you have NVIDIA-GPU which is nowdays prevalent
 for deep learning) you need to install `nvidia-container-toolkit`. 
