@@ -6,11 +6,11 @@ Aim of the wiki is to simplify usage of the `docker_files` repository.
 
 In next figure it is shown how to create docker container from Dockerfile 
 
-![Figure 1.](./utils/assets/figure1.png) 
+![Evolution of the docker components](https://github.com/larics/docker_files/blob/master/utils/assets/figure1.png)
 
 In following figure it's possible to see how different commands for docker container are used: 
 
-![Figure 2.](./utils/assets/figure2.png)
+![Docker run, start and kill command differences](https://github.com/larics/docker_files/blob/master/utils/assets/figure2.png)
 
 ## Content: 
 ### 1. [Why do we use docker in robotics?](https://github.com/larics/docker_files/wiki/1.-Introduction) 
