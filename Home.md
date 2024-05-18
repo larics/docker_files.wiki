@@ -16,7 +16,7 @@ Instructions how to enable docker to use GPU and how to use GPU with docker. Esp
 useful for deep learning, game design, and GUI programming. 
 ### 5. [FAQs](https://github.com/larics/docker_files/wiki/5.-FAQs)
 Frequently asked questions. 
-### 6. [Concept doodles] 
+### 6. [Concept doodles](https://github.com/larics/docker_files/wiki/6.-Concept-doodles)
 Graphical explanations of some core concepts. 
 
 
