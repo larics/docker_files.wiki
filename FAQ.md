@@ -17,7 +17,7 @@ ssh-add ~/.ssh/id_rsa
 
 which basically add your private keys during docker image build. 
 
-### Most common problems 
+## Common issues 
 
 One of the main problems that occurs when using Docker files for robotic applications is expiration of GPG keys for ROS. 
 More about this incident can be found [here](https://discourse.ros.org/t/ros-gpg-key-expiration-incident/20669/)
