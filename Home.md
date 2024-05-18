@@ -3,7 +3,6 @@ This wiki simplifies usage of the `docker_files` repository.
 If you have any ideas how to make this repository better, please don't hesitate 
 to reach out to: `filip.zoric@fer.hr`. 
 
-
 ## Content: 
 ### 1. [Why do we use docker in robotics?](https://github.com/larics/docker_files/wiki/1.-Introduction) 
 Brief motivation and introduction why do we use docker in robotics. It also contains explanation 
@@ -17,9 +16,7 @@ Instructions how to enable docker to use GPU and how to use GPU with docker. Esp
 useful for deep learning, game design, and GUI programming. 
 ### 5. [FAQs](https://github.com/larics/docker_files/wiki/5.-FAQs)
 Frequently asked questions. 
-### 6. [Graphical support] 
-Graphical explanations of some concepts. 
+### 6. [Concept doodles] 
+Graphical explanations of some core concepts. 
 
-
-## Suggestions
 
