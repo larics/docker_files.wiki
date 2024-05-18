@@ -6,7 +6,7 @@ for almost every GPU vendor (NVIDIA,ATI,Intel). Rest of this instructions relate
 for NVIDIA GPUs, but [here](http://wiki.ros.org/docker/Tutorials/Hardware%20Acceleration) you can find everything 
 else necessary to achieve same behaviour for different GPUs (Intel/ATI). 
 
-#### Some examples can be found in ros-melodic folder, such as moveit_intel_ros (Intel) and moveit_ros (NVIDIA).  
+**Some examples can be found in ros-melodic folder, such as moveit_intel_ros (Intel) and moveit_ros (NVIDIA).**
 
 ### How to correctly use OpenGL for better rendering capabilities in container? 
 
