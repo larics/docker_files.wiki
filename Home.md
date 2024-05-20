@@ -14,7 +14,7 @@ Basic and most often used commands.
 ### 4. [How to use docker with GPU?](https://github.com/larics/docker_files/wiki/4.-GPU-support) 
 Instructions how to enable docker to use GPU and how to use GPU with docker. Especially 
 useful for deep learning, game design, and GUI programming. 
-### 5. [FAQs](https://github.com/larics/docker_files/wiki/5.-FAQs)
+### 5. [FAQs](https://github.com/larics/docker_files/wiki/5.-FAQ)
 Frequently asked questions. 
 ### 6. [Concept doodles](https://github.com/larics/docker_files/wiki/6.-Concept-doodles)
 Graphical explanations of some core concepts. 
